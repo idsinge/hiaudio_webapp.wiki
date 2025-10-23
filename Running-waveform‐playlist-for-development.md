@@ -53,7 +53,7 @@ http://localhost:8080/waveform-playlist/web-audio-editor.html
 
 - Do changes at code and to build a new version run:  `npm run prepare`
 
-- **TODO**
+- The built version will be located at `hiaudio_webapp` folder in the following path: `src/pages/composition/scripts/waveform-playlist.umd.js`
 
 ### Keep up to date `waveform-playlist` submodule:
 
