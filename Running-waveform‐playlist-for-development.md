@@ -22,10 +22,10 @@ npm i # or npm ci
 # loads the library from "dist/waveformp-playlist/js"
 npm start
 
-# creates folder: dist AND removes waveformp-playlist.js from "dist/waveformp-playlist/js" and loads the library from the src folder
+# Will generate the "waveform-playlist.umd.js" library at "../src/pages/composition/scripts" for development
 npm run dev-hiaudio
 
-# creates folders: build, lib, styles
+# Will generate the "waveform-playlist.umd.js" library at "../src/pages/composition/scripts" for PRODUCTION
 npm run prepare-and-copy
 
 
