@@ -23,16 +23,11 @@ npm i # or npm ci
 npm start
 
 # creates folder: dist AND removes waveformp-playlist.js from "dist/waveformp-playlist/js" and loads the library from the src folder
-npm run dev
-
-# removes folders: build, lib, styles, dist?
-npm run clean
+npm run dev-hiaudio
 
 # creates folders: build, lib, styles
-npm run prepare
+npm run prepare-and-copy
 
-# creates folder: dist
-npm run build
 
 # WORK ON THE BRANCH: hiaudiodev
 git checkout hiaudiodev
