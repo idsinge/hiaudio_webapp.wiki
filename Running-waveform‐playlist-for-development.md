@@ -13,9 +13,9 @@ ruby -v
 ```bash
 cd waveform-playlist
 
-nvm use 14
+nvm use 14 # or nvm use 16.13
 
-npm ci
+npm i # or npm ci
 
 # waveform-playlist commands
 
